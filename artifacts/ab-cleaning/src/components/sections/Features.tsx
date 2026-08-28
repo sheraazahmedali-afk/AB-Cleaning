@@ -74,7 +74,7 @@ export function Features() {
             Kwaliteit Van Aan De Kust
           </h2>
 
-          <div className="max-w-[620px] space-y-4 text-sm leading-[1.35] text-foreground/80 sm:text-base">
+          <div className="max-w-[620px] space-y-4 text-[1.2rem] leading-[1.35] text-foreground/80">
             <p>
               Met meer dan 6 jaar ervaring zijn wij uitgegroeid tot een vertrouwde naam in de regio. Wij combineren technische expertise met een sterke focus op de specifieke noden van onze klanten.
             </p>
@@ -86,7 +86,7 @@ export function Features() {
           <div className="mt-5 max-w-[310px] rounded-md bg-secondary/70 px-3 py-2">
             <ul className="space-y-1.5">
               {CHECKLIST.map((item) => (
-                <li key={item} className="flex items-center gap-2 text-xs leading-tight text-foreground/80 sm:text-sm">
+                <li key={item} className="flex items-center gap-2 text-base leading-tight text-foreground/80">
                   <CheckCircle2 size={14} className="shrink-0 text-primary" />
                   <span>{item}</span>
                 </li>
@@ -100,7 +100,7 @@ export function Features() {
                 <span className="font-sans text-3xl font-normal leading-none tracking-[-0.06em] text-foreground sm:text-4xl">
                   <AnimatedStat value={stat.value} suffix={stat.suffix} isInView={statsInView} />
                 </span>
-                <span className="text-xs leading-[1.15] text-foreground/75 sm:text-sm">
+                <span className="text-base leading-[1.15] text-foreground/75">
                   {stat.label}<br />{stat.detail}
                 </span>
               </div>
