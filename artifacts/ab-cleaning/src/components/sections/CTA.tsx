@@ -3,6 +3,7 @@ import phoneIcon from '@assets/Group_33910_1787917988995.svg';
 import discussIcon from '@assets/Group_33909_1787917988995.svg';
 import calendarIcon from '@assets/Group_33911_1787917988995.svg';
 import resultIcon from '@assets/Group_33912_1787917988996.svg';
+import processArrow from '@assets/Group_33971_1787918462562.svg';
 
 const STEPS = [
   {
@@ -61,12 +62,12 @@ export function CTA() {
                 className="relative flex flex-col items-center text-center"
               >
                 {index < STEPS.length - 1 && (
-                  <span
+                  <img
+                    src={processArrow}
+                    alt=""
                     aria-hidden="true"
-                    className="absolute left-[calc(50%+42px)] top-[16px] hidden h-5 w-[calc(100%-84px)] -skew-y-[15deg] rounded-[50%] border-t-2 border-dashed border-white/90 lg:block"
-                  >
-                    <span className="absolute -right-1 -top-[6px] h-2 w-2 rotate-45 border-r-2 border-t-2 border-white/90" />
-                  </span>
+                    className="pointer-events-none absolute left-[calc(50%+36px)] top-[-8px] hidden h-auto w-[calc(100%-72px)] max-w-[247px] lg:block"
+                  />
                 )}
 
                 <div className="flex h-[52px] w-[52px] items-center justify-center rounded-[8px] bg-white">
