@@ -48,7 +48,7 @@ export function Hero() {
             
             <a 
               href="#quote" 
-              className="group mb-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:px-5 sm:py-3"
+              className="group mb-5 inline-flex items-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-4 py-2.5 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[15px] sm:px-5 sm:py-3"
               style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
             >
               Offerte aanvragen
