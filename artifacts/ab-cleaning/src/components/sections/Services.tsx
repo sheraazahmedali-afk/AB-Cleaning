@@ -11,42 +11,42 @@ const SERVICES = [
   {
     title: "Vakantiehuizen / Airbnb's",
     description: 'Professionele schoonmaak voor uw vakantiewoning of Airbnb, wij zorgen voor een zorgeloze start en een frisse uitstraling.',
-    tags: ['Nette afwerking', 'Wegwerpvriendelijk', 'Aandacht voor details'],
+    tags: ['Huis schoonmaken', 'Woning schoonmaken', 'Appartement schoonmaken'],
     image: serviceHoliday,
     alt: 'Lege vakantiewoning met ramen',
   },
   {
     title: 'Kantoren',
     description: 'Zorg voor een professionele en hygiënische werkomgeving waar u en uw team prettig kunnen werken.',
-    tags: ['Nette werkplekken', 'Verzorgde uitstraling', 'Aangepast onderhoud'],
+    tags: ['Huis schoonmaken', 'Woning schoonmaken', 'Appartement schoonmaken'],
     image: serviceOffice,
     alt: 'Kantoor met bureaus en ramen',
   },
   {
     title: 'Gemene Delen',
     description: 'Trappenhal, gangen en gemeenschappelijke ruimtes netjes, fris en verzorgd voor elke bewoner.',
-    tags: ['Nette gemeenschappelijke', 'Wegwerpvriendelijk', 'Aangenaam resultaat'],
+    tags: ['Huis schoonmaken', 'Woning schoonmaken', 'Appartement schoonmaken'],
     image: serviceShared,
     alt: 'Gemeenschappelijk balkon',
   },
   {
     title: 'Opritten & Terras',
     description: 'Terras en oprit professioneel gereinigd zodat elke buitenruimte opnieuw verzorgd en uitnodigend oogt.',
-    tags: ['Natte afwerking', 'Veilig toegankelijk', 'Aangenaam resultaat'],
+    tags: ['Huis schoonmaken', 'Woning schoonmaken', 'Appartement schoonmaken'],
     image: serviceTerrace,
     alt: 'Terras met railing',
   },
   {
     title: 'Schoonmaak Na Bouw',
     description: 'Wij maken uw ruimte schoon na bouwwerken en verwijderen stof en resten voor een nette oplevering.',
-    tags: ['Na bouwreiniging', 'Weg met bouwstof', 'Afgewerkt resultaat'],
+    tags: ['Huis schoonmaken', 'Woning schoonmaken', 'Appartement schoonmaken'],
     image: servicePostBuild,
     alt: 'Ruimte na bouwwerken',
   },
   {
     title: 'Ramen Wassen',
     description: 'Streeploze ramen met zorg voor elk raam, kozijn en glasoppervlak voor een helder resultaat.',
-    tags: ['Nette afwerking', 'Wegwerpvriendelijk', 'Aangenaam resultaat'],
+    tags: ['Huis schoonmaken', 'Woning schoonmaken', 'Appartement schoonmaken'],
     image: serviceWindows,
     alt: 'Grote ramen met zicht op het terras',
   },
@@ -90,9 +90,9 @@ export function Services() {
                 <p className="mt-1 line-clamp-2 text-base leading-[1.25] text-foreground/75">
                   {service.description}
                 </p>
-                <div className="mt-2 flex flex-wrap gap-1">
+                <div className="mt-2 flex flex-wrap gap-2">
                   {service.tags.map((tag) => (
-                    <span key={tag} className="rounded-[7px] bg-[#DCE8CC] px-4 py-2 text-sm leading-tight text-foreground/75">
+                    <span key={tag} className="rounded-[7px] bg-[#DCE8CC] px-4 py-2 text-base leading-tight text-foreground/75">
                       {tag}
                     </span>
                   ))}
