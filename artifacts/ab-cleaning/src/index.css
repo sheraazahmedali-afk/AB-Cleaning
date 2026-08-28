@@ -75,7 +75,7 @@
   --popover-border: 34 10% 85%;
 
   /* Green Identity */
-  --primary: 130 50% 41%;
+  --primary: 118.32 61.86% 33.92%;
   --primary-foreground: 0 0% 100%;
 
   /* Soft Green Secondary */
@@ -97,7 +97,7 @@
   --destructive-foreground: 210 40% 98%;
 
   --input: 34 10% 85%;
-  --ring: 130 50% 41%;
+  --ring: 118.32 61.86% 33.92%;
 
   --radius: 1rem;
 }
@@ -115,7 +115,7 @@
   --popover-foreground: 34 50% 97%;
   --popover-border: 0 0% 20%;
 
-  --primary: 130 50% 41%;
+  --primary: 118.32 61.86% 33.92%;
   --primary-foreground: 0 0% 100%;
 
   --secondary: 130 20% 18%;
@@ -134,7 +134,7 @@
   --destructive-foreground: 34 50% 97%;
 
   --input: 0 0% 20%;
-  --ring: 130 50% 41%;
+  --ring: 118.32 61.86% 33.92%;
 }
 
 @layer base {
