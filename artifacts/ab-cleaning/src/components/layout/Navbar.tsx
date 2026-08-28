@@ -91,14 +91,14 @@ export function Navbar() {
         </nav>
 
         {/* Call Us */}
-        <div className="hidden items-center gap-2 md:flex">
-          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-[8px]">
+        <div className="hidden items-center gap-3 md:flex">
+          <div className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-[12px]">
             <img src={phoneTile} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full" />
-            <img src={phoneIcon} alt="" aria-hidden="true" className="relative h-4 w-4" />
+            <img src={phoneIcon} alt="" aria-hidden="true" className="relative h-6 w-6" />
           </div>
-          <div className="flex flex-col items-end">
-            <span className="mb-0.5 text-xs font-medium text-foreground/70">Call Us</span>
-            <a href="tel:0465441812" className="text-sm font-bold text-foreground transition-colors hover:text-primary">
+          <div className="flex flex-col items-start">
+            <span className="mb-0.5 text-xs font-normal text-foreground/70">Call Us</span>
+            <a href="tel:0465441812" className="text-base font-bold text-foreground transition-colors hover:text-primary">
               0465 44 18 12
             </a>
           </div>
@@ -134,13 +134,13 @@ export function Navbar() {
                   {link.name}
                 </a>
               ))}
-              <div className="mt-2 flex items-center gap-2 py-2">
-                <div className="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-[8px]">
+              <div className="mt-2 flex items-center gap-3 py-2">
+                <div className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-[12px]">
                   <img src={phoneTile} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full" />
-                  <img src={phoneIcon} alt="" aria-hidden="true" className="relative h-4 w-4" />
+                  <img src={phoneIcon} alt="" aria-hidden="true" className="relative h-6 w-6" />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-xs font-medium text-foreground/70">Call Us</span>
+                  <span className="text-xs font-normal text-foreground/70">Call Us</span>
                   <a href="tel:0465441812" className="text-lg font-bold text-foreground">
                     0465 44 18 12
                   </a>
