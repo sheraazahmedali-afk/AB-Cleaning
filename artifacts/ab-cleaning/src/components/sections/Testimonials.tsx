@@ -156,7 +156,7 @@ export function Testimonials() {
             aria-label="Vorige testimonial"
             className="flex h-9 w-9 items-center justify-center rounded-[6px] bg-primary text-primary-foreground transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
-            <SiteArrow direction="left" color="light" className="w-[18px]" />
+            <SiteArrow direction="left" color="light" className="w-[16px]" />
           </button>
 
           <div className="flex items-center gap-1.5" aria-label={`Testimonial ${activeIndex + 1} van ${REVIEWS.length}`}>
@@ -180,7 +180,7 @@ export function Testimonials() {
             aria-label="Volgende testimonial"
             className="flex h-9 w-9 items-center justify-center rounded-[6px] bg-primary text-primary-foreground transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
-            <SiteArrow color="light" className="w-[18px]" />
+            <SiteArrow color="light" className="w-[16px]" />
           </button>
         </div>
       </div>

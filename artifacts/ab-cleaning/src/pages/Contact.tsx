@@ -328,7 +328,7 @@ export default function Contact() {
                       <p className="mt-1 text-sm text-primary-foreground/75">0465 44 18 12</p>
                     </div>
                   </div>
-                  <SiteArrow color="light" className="w-[20px]" />
+                  <SiteArrow color="light" className="w-[18px]" />
                 </a>
               </div>
 
