@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
 import { Menu, X, Sparkles, Leaf } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import logo from '@assets/ABcleaning_Logo_website_1787916165240.png';
 
 const NAV_LINKS = [
   { name: 'Diensten', href: '#diensten' },
@@ -43,32 +44,29 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-background/95 backdrop-blur-md shadow-sm py-4 border-b border-border'
-          : 'bg-background py-6 border-b border-border/60'
+          ? 'bg-background/95 py-2.5 shadow-sm backdrop-blur-md border-b border-border'
+          : 'bg-background py-2.5 border-b border-border/60'
       }`}
     >
-      <div className="container mx-auto px-6 lg:px-12 max-w-[1400px] flex items-center justify-between">
-        <Link href="/" className="flex flex-col items-center group">
-          <div className="text-primary flex items-center justify-center transition-transform group-hover:scale-105">
-            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M24 4L4 40H44L24 4Z" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/>
-              <path d="M24 16L12 36H36L24 16Z" fill="currentColor"/>
-              <circle cx="24" cy="30" r="4" fill="var(--color-background)" />
-            </svg>
+      <div className="container mx-auto flex max-w-[1400px] items-center justify-between px-6 lg:px-12">
+        <Link href="/" className="group flex items-center">
+          <div className="relative h-12 w-[84px] overflow-hidden mix-blend-multiply transition-transform group-hover:scale-105">
+            <img
+              src={logo}
+              alt="AB Cleaning"
+              className="absolute left-[-14px] top-[-8px] max-w-none w-[112px]"
+            />
           </div>
-          <span className="font-sans font-black italic text-sm tracking-widest text-foreground mt-1">
-            AB CLEANING
-          </span>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-10">
+        <nav className="hidden items-center gap-7 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.name}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="text-sm font-medium text-foreground hover:text-primary transition-colors py-1"
+              className="py-1 text-[10px] font-medium text-foreground transition-colors hover:text-primary"
             >
               {link.name}
             </a>
@@ -76,9 +74,9 @@ export function Navbar() {
         </nav>
 
         {/* Call Us */}
-        <div className="hidden md:flex flex-col items-end">
-          <span className="text-xs text-foreground/70 font-medium mb-0.5">Call Us</span>
-          <a href="tel:0465441812" className="text-base font-bold text-foreground hover:text-primary transition-colors">
+        <div className="hidden flex-col items-end md:flex">
+          <span className="mb-0.5 text-[10px] font-medium text-foreground/70">Call Us</span>
+          <a href="tel:0465441812" className="text-[10px] font-bold text-foreground transition-colors hover:text-primary">
             0465 44 18 12
           </a>
         </div>
