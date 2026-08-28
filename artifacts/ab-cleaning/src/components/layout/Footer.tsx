@@ -7,7 +7,7 @@ const quickLinks = [
   ['Diensten', '#diensten'],
   ['Over ons', '/over-ons'],
   ['Reviews', '/reviews'],
-  ['Contact', '#quote'],
+  ['Contact', '/contact'],
 ];
 
 const services = [

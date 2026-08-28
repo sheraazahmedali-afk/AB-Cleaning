@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { name: 'Over Ons', href: '/over-ons' },
   { name: 'Reviews', href: '/reviews' },
   { name: 'FAQ', href: '/veelgestelde-vragen' },
-  { name: 'Contact', href: '#quote' },
+  { name: 'Contact', href: '/contact' },
 ];
 
 export function Navbar() {
