@@ -5,7 +5,7 @@ import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 const quickLinks = [
   ['Home', '#home'],
   ['Diensten', '#services'],
-  ['Over ons', '#over-ons'],
+  ['Over ons', '/over-ons'],
   ['Reviews', '#reviews'],
   ['Contact', '#quote'],
 ];
@@ -42,7 +42,7 @@ export function Footer() {
           Laten we samen een betekenisvolle, meetbare impact creëren!
         </p>
         <a
-          href="#quote"
+          href="/#quote"
           className="mt-4 inline-flex items-center gap-1.5 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 focus-visible:ring-offset-primary sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
           style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
         >

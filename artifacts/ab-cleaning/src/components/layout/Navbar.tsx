@@ -8,7 +8,7 @@ import phoneIcon from '@assets/Vector_1787924486524.svg';
 
 const NAV_LINKS = [
   { name: 'Diensten', href: '#diensten' },
-  { name: 'Over Ons', href: '#over-ons' },
+  { name: 'Over Ons', href: '/over-ons' },
   { name: 'Reviews', href: '#reviews' },
   { name: 'FAQ', href: '#faq' },
   { name: 'Contact', href: '#quote' },
@@ -36,17 +36,24 @@ export function Navbar() {
       return;
     }
 
-    const target = document.querySelector(href);
-    if (target) {
-      const scrollToTarget = () => {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      };
+    const scrollToTarget = () => {
+      const target = document.querySelector(href);
 
-      if (isMobileMenuOpen) {
-        window.setTimeout(scrollToTarget, 260);
-      } else {
-        scrollToTarget();
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
       }
+
+      setLocation(`/${href}`);
+      window.setTimeout(() => {
+        document.querySelector(href)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 320);
+    };
+
+    if (isMobileMenuOpen) {
+      window.setTimeout(scrollToTarget, 260);
+    } else {
+      scrollToTarget();
     }
   };
 
