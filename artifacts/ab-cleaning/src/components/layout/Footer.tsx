@@ -51,7 +51,7 @@ export function Footer() {
         </a>
       </div>
 
-      <div className="relative z-10 mx-auto mt-5 w-full max-w-[1060px] rounded-[1.25rem] bg-background px-7 pb-3 pt-7 text-foreground sm:mt-7 sm:px-9 sm:pt-8 lg:w-[82%] lg:px-10">
+      <div className="relative z-10 mx-auto mt-5 w-full max-w-[1060px] rounded-[50px] bg-background px-7 pb-3 pt-7 text-foreground sm:mt-7 sm:px-9 sm:pt-8 lg:w-[82%] lg:px-10">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[0.75fr_1.7fr_1.25fr_1.2fr] lg:gap-x-8 lg:gap-y-7">
           <div className="lg:row-span-2">
             <h3 className="text-sm font-medium sm:text-base">Snelle links</h3>
