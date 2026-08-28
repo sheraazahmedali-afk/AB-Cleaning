@@ -90,12 +90,21 @@ export function Services() {
                 <p className="mt-1 line-clamp-2 text-base leading-[1.25] text-foreground/75">
                   {service.description}
                 </p>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {service.tags.map((tag) => (
-                    <span key={tag} className="rounded-[7px] bg-[#DCE8CC] px-4 py-2 text-base leading-tight text-foreground/75">
-                      {tag}
-                    </span>
-                  ))}
+                <div className="mt-2 flex flex-col gap-y-2">
+                  <div className="flex flex-wrap gap-2">
+                    {service.tags.slice(0, 2).map((tag) => (
+                      <span key={tag} className="min-w-0 max-w-full break-words rounded-[7px] bg-[#DCE8CC] px-4 py-2 text-base leading-tight text-foreground/75 lg:whitespace-nowrap">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {service.tags.slice(2).map((tag) => (
+                      <span key={tag} className="min-w-0 max-w-full break-words rounded-[7px] bg-[#DCE8CC] px-4 py-2 text-base leading-tight text-foreground/75 lg:whitespace-nowrap">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
 
