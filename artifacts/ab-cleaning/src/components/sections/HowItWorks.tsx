@@ -75,11 +75,11 @@ export function HowItWorks() {
 
           <a
             href="#quote"
-            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-base font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:py-3 sm:text-[1.1rem]"
+            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 pt-3 pb-2.5 text-base font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:pt-3.5 sm:pb-3 sm:text-[1.1rem]"
             style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
           >
             Offerte aanvragen
-            <SiteArrow className="w-[18px] transition-transform group-hover:translate-x-0.5" />
+            <SiteArrow className="w-[16px] transition-transform group-hover:translate-x-0.5" />
           </a>
         </motion.div>
 

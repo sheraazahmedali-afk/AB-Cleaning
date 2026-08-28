@@ -43,11 +43,11 @@ export function Footer() {
         </p>
         <a
           href="/#quote"
-          className="mt-4 inline-flex items-center gap-1.5 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 focus-visible:ring-offset-primary sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+          className="mt-4 inline-flex items-center gap-1.5 rounded-[16px] bg-transparent bg-no-repeat px-4 pt-3 pb-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 focus-visible:ring-offset-primary sm:rounded-[18px] sm:px-5 sm:pt-3.5 sm:pb-3 sm:text-sm"
           style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
         >
           Offerte aanvragen
-          <SiteArrow className="w-[18px]" />
+          <SiteArrow className="w-[16px]" />
         </a>
       </div>
 

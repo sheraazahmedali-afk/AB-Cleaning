@@ -106,7 +106,7 @@ const CATEGORIES: FaqCategory[] = [
 ];
 
 const actionClass =
-  'group inline-flex items-center justify-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-5 py-3 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2';
+  'group inline-flex items-center justify-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-5 pt-3.5 pb-3 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2';
 
 export default function Faq() {
   const [openQuestion, setOpenQuestion] = useState<string | null>(null);
@@ -252,12 +252,12 @@ export default function Faq() {
                 <a href="tel:0465441812" className={actionClass} style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}>
                   <Phone size={16} strokeWidth={1.8} />
                   Bel: 0465 44 18 12
-                  <SiteArrow className="w-[18px]" />
+                  <SiteArrow className="w-[16px]" />
                 </a>
                 <a href="mailto:abcleaning@outlook.be" className={actionClass} style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}>
                   <MessageCircle size={16} strokeWidth={1.8} />
                   Stuur bericht
-                  <SiteArrow className="w-[18px]" />
+                  <SiteArrow className="w-[16px]" />
                 </a>
               </div>
 

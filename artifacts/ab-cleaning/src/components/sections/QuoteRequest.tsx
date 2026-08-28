@@ -59,11 +59,11 @@ export function QuoteRequest() {
 
           <a
             href="#quote-form"
-            className="mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+            className="mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 pt-3 pb-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:pt-3.5 sm:pb-3 sm:text-sm"
             style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
           >
             Start bericht
-            <SiteArrow className="w-[18px]" />
+            <SiteArrow className="w-[16px]" />
           </a>
 
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 sm:mt-7">
@@ -151,11 +151,11 @@ export function QuoteRequest() {
 
             <button
               type="submit"
-              className="mt-3 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+              className="mt-3 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 pt-3 pb-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:pt-3.5 sm:pb-3 sm:text-sm"
               style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
             >
               {submitted ? 'Aanvraag verzonden' : 'Verstuur aanvraag'}
-              <SiteArrow className="w-[18px]" />
+              <SiteArrow className="w-[16px]" />
             </button>
             {submitted && (
               <p className="mt-2 text-[10px] text-primary sm:text-xs" role="status">

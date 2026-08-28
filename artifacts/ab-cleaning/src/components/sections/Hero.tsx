@@ -48,11 +48,11 @@ export function Hero() {
             
             <a 
               href="#quote" 
-              className="group mb-5 inline-flex items-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-4 py-2.5 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[15px] sm:px-5 sm:py-3"
+              className="group mb-5 inline-flex items-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-4 pt-3 pb-2.5 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[15px] sm:px-5 sm:pt-3.5 sm:pb-3"
               style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
             >
               Offerte aanvragen
-              <SiteArrow className="w-[18px] transition-transform group-hover:translate-x-0.5" />
+              <SiteArrow className="w-[16px] transition-transform group-hover:translate-x-0.5" />
             </a>
 
             <div className="flex flex-nowrap gap-x-5 sm:gap-x-6">

@@ -24,7 +24,7 @@ const inputClassName =
   'mt-1 h-11 w-full rounded-[6px] border border-[#E1D7BD] bg-background/40 px-3 text-sm text-foreground outline-none placeholder:text-foreground/35 transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15';
 
 const actionClass =
-  'group inline-flex items-center justify-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-5 py-3 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2';
+  'group inline-flex items-center justify-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-5 pt-3.5 pb-3 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2';
 
 function FileUploadField({
   files,
@@ -167,7 +167,7 @@ export default function Contact() {
                 >
                   <Phone size={16} strokeWidth={1.8} />
                   Bel ons — 0465 44 18 12
-                  <SiteArrow className="w-[18px]" />
+                  <SiteArrow className="w-[16px]" />
                 </a>
                 <a
                   href="mailto:info@abcleaning.be"
@@ -176,7 +176,7 @@ export default function Contact() {
                 >
                   <Mail size={16} strokeWidth={1.8} />
                   Email ons — info@abcleaning.be
-                  <SiteArrow className="w-[18px]" />
+                  <SiteArrow className="w-[16px]" />
                 </a>
               </div>
 
@@ -275,7 +275,7 @@ export default function Contact() {
                   style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
                 >
                   {submitted ? 'Aanvraag verzonden' : 'Verstuur aanvraag'}
-                  <SiteArrow className="w-[18px]" />
+                  <SiteArrow className="w-[16px]" />
                 </button>
                 {submitted && (
                   <p className="mt-3 text-sm text-primary" role="status">
