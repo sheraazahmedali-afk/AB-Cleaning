@@ -94,13 +94,13 @@ export function Features() {
             </ul>
           </div>
 
-          <div ref={statsRef} className="mt-5 grid w-full max-w-[430px] grid-cols-2 gap-x-8 gap-y-5">
+          <div ref={statsRef} className="mt-5 grid w-full max-w-[520px] grid-cols-2 gap-x-8 gap-y-5">
             {STATS.map((stat) => (
-              <div key={stat.value + stat.label} className="flex items-center gap-2">
-                <span className="font-sans text-[38px] font-normal leading-none tracking-[-0.06em] text-foreground sm:text-[58px]">
+              <div key={stat.value + stat.label} className="flex min-w-0 items-center gap-2">
+                <span className="shrink-0 font-sans text-[38px] font-normal leading-none tracking-[-0.06em] text-foreground sm:text-[58px]">
                   <AnimatedStat value={stat.value} suffix={stat.suffix} isInView={statsInView} />
                 </span>
-                <span className="text-xs leading-[1.1] text-foreground/75 sm:text-sm">
+                <span className="min-w-0 text-xs leading-[1.1] text-foreground/75 sm:text-sm lg:whitespace-nowrap">
                   {stat.label}<br />{stat.detail}
                 </span>
               </div>
