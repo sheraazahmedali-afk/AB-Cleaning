@@ -1,13 +1,14 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
-import { Menu, X, Sparkles } from 'lucide-react';
+import { Menu, X, Sparkles, Leaf } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const NAV_LINKS = [
-  { name: 'Services', href: '#services' },
-  { name: 'How It Works', href: '#how-it-works' },
+  { name: 'Diensten', href: '#diensten' },
+  { name: 'Over Ons', href: '#over-ons' },
   { name: 'Reviews', href: '#reviews' },
   { name: 'FAQ', href: '#faq' },
+  { name: 'Contact', href: '#contact' },
 ];
 
 export function Navbar() {
@@ -27,13 +28,11 @@ export function Navbar() {
     e.preventDefault();
     setIsMobileMenuOpen(false);
     
-    // If not a hash link, use wouter
     if (!href.startsWith('#')) {
       setLocation(href);
       return;
     }
 
-    // Smooth scroll
     const target = document.querySelector(href);
     if (target) {
       target.scrollIntoView({ behavior: 'smooth' });
@@ -44,40 +43,45 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-background/80 backdrop-blur-md border-b shadow-sm py-3'
-          : 'bg-transparent py-5'
+          ? 'bg-background/95 backdrop-blur-md shadow-sm py-4 border-b border-border'
+          : 'bg-background py-6 border-b border-border/60'
       }`}
     >
-      <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group">
-          <div className="bg-primary text-primary-foreground p-1.5 rounded-md flex items-center justify-center group-hover:scale-105 transition-transform">
-            <Sparkles size={20} />
+      <div className="container mx-auto px-6 lg:px-12 max-w-[1400px] flex items-center justify-between">
+        <Link href="/" className="flex flex-col items-center group">
+          <div className="text-primary flex items-center justify-center transition-transform group-hover:scale-105">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 4L4 40H44L24 4Z" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M24 16L12 36H36L24 16Z" fill="currentColor"/>
+              <circle cx="24" cy="30" r="4" fill="var(--color-background)" />
+            </svg>
           </div>
-          <span className="font-serif font-bold text-xl tracking-tight text-foreground">
-            AB <span className="font-sans font-light opacity-60 mx-1">-</span> Cleaning
+          <span className="font-sans font-black italic text-sm tracking-widest text-foreground mt-1">
+            AB CLEANING
           </span>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-10">
           {NAV_LINKS.map((link) => (
             <a
               key={link.name}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-primary after:transition-all hover:after:w-full py-1"
+              className="text-sm font-medium text-foreground hover:text-primary transition-colors py-1"
             >
               {link.name}
             </a>
           ))}
-          <a
-            href="#booking"
-            onClick={(e) => handleNavClick(e, '#booking')}
-            className="bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-primary/90 transition-all hover-elevate shadow-sm"
-          >
-            Book Now
-          </a>
         </nav>
+
+        {/* Call Us */}
+        <div className="hidden md:flex flex-col items-end">
+          <span className="text-xs text-foreground/70 font-medium mb-0.5">Call Us</span>
+          <a href="tel:0465441812" className="text-base font-bold text-foreground hover:text-primary transition-colors">
+            0465 44 18 12
+          </a>
+        </div>
 
         {/* Mobile Toggle */}
         <button
@@ -109,13 +113,12 @@ export function Navbar() {
                   {link.name}
                 </a>
               ))}
-              <a
-                href="#booking"
-                onClick={(e) => handleNavClick(e, '#booking')}
-                className="bg-primary text-primary-foreground px-5 py-3 rounded-md text-center text-sm font-semibold hover:bg-primary/90 transition-all mt-2"
-              >
-                Book Now
-              </a>
+              <div className="flex flex-col py-2 mt-2">
+                <span className="text-xs text-foreground/70 font-medium">Call Us</span>
+                <a href="tel:0465441812" className="text-lg font-bold text-foreground">
+                  0465 44 18 12
+                </a>
+              </div>
             </nav>
           </motion.div>
         )}

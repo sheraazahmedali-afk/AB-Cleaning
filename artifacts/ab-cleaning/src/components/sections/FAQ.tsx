@@ -4,24 +4,24 @@ import { ChevronDown } from 'lucide-react';
 
 const FAQS = [
   {
-    question: 'Do I need to be home during the cleaning?',
-    answer: 'Not at all. Many of our clients provide us with a spare key or lockbox code. Our vetted professionals are fully insured and trustworthy, so you can return to a sparkling clean home without disrupting your day.'
+    question: 'Moet ik aanwezig zijn tijdens de schoonmaak?',
+    answer: 'Zeker niet. Veel van onze klanten laten een sleutel achter in een sleutelkastje. Ons team is volledig betrouwbaar en we zorgen ervoor dat de woning perfect is afgesloten na de schoonmaak.'
   },
   {
-    question: 'Do you bring your own cleaning supplies?',
-    answer: 'Yes, we provide all high-quality, professional-grade cleaning supplies and equipment. If you have specific eco-friendly preferences or allergies, please let us know and we can accommodate with specialized products.'
+    question: 'Brengen jullie eigen schoonmaakproducten mee?',
+    answer: 'Ja, wij voorzien alle professionele schoonmaakproducten en materialen (stofzuigers, dweilsystemen, etc.). U hoeft zelf niets te voorzien.'
   },
   {
-    question: 'What is your cancellation policy?',
-    answer: 'We require 24 hours notice for cancellations or rescheduling. Cancellations made with less than 24 hours notice may be subject to a nominal fee to compensate our team members for their blocked schedule.'
+    question: 'Kan ik ook in het weekend rekenen op jullie?',
+    answer: 'Ja, voor vakantiehuizen en Airbnb\'s weten we dat de wissels vaak op vrijdag, zaterdag of zondag vallen. Wij zijn 7/7 beschikbaar.'
   },
   {
-    question: 'Are your cleaners background checked?',
-    answer: 'Absolutely. Security and trust are our core pillars. Every team member undergoes a comprehensive national background check, reference verification, and rigorous training before they ever enter a client\'s home.'
+    question: 'Hoe snel kunnen jullie starten?',
+    answer: 'Vaak kunnen we al binnen enkele dagen opstarten voor gemene delen, of meteen meedraaien in de planning voor Airbnb-wissels. Neem contact op voor onze exacte beschikbaarheid.'
   },
   {
-    question: 'How do I pay for the service?',
-    answer: 'We operate a cashless, secure system. A card is held on file during booking, but you are only charged after the service is completed and you are 100% satisfied.'
+    question: 'Zijn jullie verzekerd bij schade?',
+    answer: 'Uiteraard. Wij zijn volledig verzekerd. Mocht er onverhoopt toch iets misgaan tijdens de schoonmaak, dan wordt dit professioneel en snel opgelost.'
   }
 ];
 
@@ -30,15 +30,15 @@ export function FAQ() {
 
   return (
     <section id="faq" className="py-24 bg-background">
-      <div className="container mx-auto px-6 max-w-3xl">
+      <div className="container mx-auto px-6 lg:px-12 max-w-3xl">
         <div className="text-center mb-16">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4"
+            className="text-3xl md:text-4xl lg:text-5xl font-sans font-medium text-foreground mb-4"
           >
-            Common Questions
+            Veelgestelde Vragen
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -47,7 +47,7 @@ export function FAQ() {
             transition={{ delay: 0.1 }}
             className="text-foreground/70"
           >
-            Everything you need to know about our premium service.
+            Vind snel een antwoord op uw vraag.
           </motion.p>
         </div>
 

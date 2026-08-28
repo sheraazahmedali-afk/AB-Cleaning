@@ -1,110 +1,206 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, MapPin, Phone, Mail, Clock, Instagram, Facebook } from 'lucide-react';
+import { Link } from 'wouter';
 
 export function CTA() {
   return (
-    <section id="booking" className="py-24 relative overflow-hidden bg-background">
-      {/* Decorative background elements */}
-      <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl translate-y-1/3 -translate-x-1/3 pointer-events-none" />
-
-      <div className="container mx-auto px-6 max-w-5xl relative z-10">
+    <section id="contact" className="py-24 relative bg-background">
+      <div className="container mx-auto px-6 lg:px-12 max-w-[1400px] relative z-10">
+        
+        {/* Banner */}
         <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-          className="bg-card border border-border shadow-xl rounded-3xl overflow-hidden flex flex-col md:flex-row"
+          className="bg-primary text-primary-foreground rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6 mb-16 shadow-lg"
         >
+          <div>
+            <div className="flex items-center gap-2 text-cta mb-2">
+              <span className="text-xl leading-none">+</span>
+              <h3 className="font-sans font-bold text-xl">Professionele reiniging, betaalbaar & betrouwbaar</h3>
+            </div>
+            <p className="text-primary-foreground/90">Uw pand weer in topconditie. Vraag vandaag nog een vrijblijvende offerte aan.</p>
+          </div>
+          <Link 
+            href="#contact-form"
+            className="shrink-0 bg-white text-primary px-6 py-3 rounded-full font-bold hover:bg-white/90 transition-colors shadow-sm flex items-center gap-2"
+          >
+            Offerte aanvragen
+            <ArrowRight size={18} />
+          </Link>
+        </motion.div>
+
+        <div id="contact-form" className="flex flex-col lg:flex-row gap-12 lg:gap-24">
           {/* Form Side */}
-          <div className="md:w-3/5 p-8 md:p-12">
-            <h2 className="text-3xl font-serif font-bold mb-2 text-foreground">Ready for a spotless home?</h2>
-            <p className="text-foreground/70 mb-8 text-sm">
-              Fill out the details below and we'll reach out within an hour to confirm your booking and exact pricing.
+          <motion.div 
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="lg:w-3/5"
+          >
+            <div className="text-primary text-xs font-bold tracking-wider uppercase mb-4">
+              — CONTACT & OFFERTE
+            </div>
+            <h2 className="text-4xl md:text-5xl font-sans font-bold text-foreground mb-4">
+              Vraag uw <span className="text-primary">gratis</span> offerte aan
+            </h2>
+            <p className="text-foreground/70 mb-10 max-w-lg">
+              Vul het formulier in en ontvang <span className="font-bold text-foreground">binnen 24 uur</span> een vrijblijvende offerte op maat. Snel, eenvoudig en zonder verplichtingen.
             </p>
 
-            <form className="space-y-5" onSubmit={(e) => e.preventDefault()}>
-              <div className="grid grid-cols-2 gap-5">
+            <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label htmlFor="firstName" className="text-sm font-medium text-foreground">First Name</label>
+                  <label htmlFor="name" className="text-sm font-bold text-foreground">Naam *</label>
                   <input 
                     type="text" 
-                    id="firstName"
-                    className="w-full px-4 py-3 rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 transition-shadow text-foreground"
-                    placeholder="Jane"
+                    id="name"
+                    className="w-full px-4 py-3 rounded-xl border border-input bg-card focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
+                    placeholder="Voor- en achternaam"
                   />
                 </div>
                 <div className="space-y-2">
-                  <label htmlFor="lastName" className="text-sm font-medium text-foreground">Last Name</label>
+                  <label htmlFor="email" className="text-sm font-bold text-foreground">E-mailadres *</label>
                   <input 
-                    type="text" 
-                    id="lastName"
-                    className="w-full px-4 py-3 rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 transition-shadow text-foreground"
-                    placeholder="Doe"
+                    type="email" 
+                    id="email"
+                    className="w-full px-4 py-3 rounded-xl border border-input bg-card focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
+                    placeholder="voorbeeld@email.be"
                   />
                 </div>
               </div>
 
-              <div className="space-y-2">
-                <label htmlFor="email" className="text-sm font-medium text-foreground">Email Address</label>
-                <input 
-                  type="email" 
-                  id="email"
-                  className="w-full px-4 py-3 rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 transition-shadow text-foreground"
-                  placeholder="jane@example.com"
-                />
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                  <label htmlFor="phone" className="text-sm font-bold text-foreground">Telefoonnummer *</label>
+                  <input 
+                    type="tel" 
+                    id="phone"
+                    className="w-full px-4 py-3 rounded-xl border border-input bg-card focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground"
+                    placeholder="04XX XX XX XX"
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label htmlFor="service" className="text-sm font-bold text-foreground">Type dienst *</label>
+                  <select 
+                    id="service"
+                    defaultValue=""
+                    className="w-full px-4 py-3 rounded-xl border border-input bg-card focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground appearance-none"
+                  >
+                    <option value="" disabled>Selecteer een dienst</option>
+                    <option value="ramenwassen">Ramenwassen</option>
+                    <option value="kantoren">Kantoren</option>
+                    <option value="gemene-delen">Gemeenschappelijke delen</option>
+                  </select>
+                </div>
               </div>
 
               <div className="space-y-2">
-                <label htmlFor="service" className="text-sm font-medium text-foreground">Desired Service</label>
-                <select 
-                  id="service"
-                  className="w-full px-4 py-3 rounded-xl border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary/50 transition-shadow text-foreground appearance-none"
+                <label htmlFor="message" className="text-sm font-bold text-foreground">Bericht *</label>
+                <textarea 
+                  id="message"
+                  rows={4}
+                  className="w-full px-4 py-3 rounded-xl border border-input bg-card focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground resize-none"
+                  placeholder="Vertel ons meer over uw project of wensen..."
+                ></textarea>
+              </div>
+
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
+                <div className="flex items-center gap-2 text-sm text-foreground/70">
+                  <div className="bg-primary/20 text-primary p-1 rounded-full">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </div>
+                  Uw gegevens zijn veilig en worden niet gedeeld.
+                </div>
+                <button 
+                  type="submit"
+                  className="w-full sm:w-auto bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold hover:bg-primary/90 transition-all flex items-center justify-center gap-2 shadow-sm"
                 >
-                  <option value="standard">Standard Clean</option>
-                  <option value="deep">Deep Clean</option>
-                  <option value="move">Move In / Move Out Clean</option>
-                </select>
+                  Offerte aanvragen
+                </button>
               </div>
-
-              <button 
-                type="submit"
-                className="w-full bg-primary text-primary-foreground py-4 rounded-xl font-bold hover:bg-primary/90 transition-all hover-elevate mt-4 flex items-center justify-center gap-2 group"
-              >
-                Request Booking
-                <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
-              </button>
             </form>
-          </div>
+          </motion.div>
 
           {/* Info Side */}
-          <div className="md:w-2/5 bg-primary p-8 md:p-12 text-primary-foreground flex flex-col justify-center">
-            <h3 className="font-serif text-2xl font-bold mb-6">What happens next?</h3>
-            <ul className="space-y-6">
-              <li className="flex items-start gap-4">
-                <CheckCircle2 className="text-secondary shrink-0 mt-1" size={24} />
-                <div>
-                  <h4 className="font-bold mb-1">Quick Confirmation</h4>
-                  <p className="text-primary-foreground/70 text-sm">We'll review your request and confirm availability within 1 business hour.</p>
+          <motion.div 
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="lg:w-2/5"
+          >
+            <div className="bg-primary p-8 md:p-10 rounded-[2rem] text-primary-foreground h-full">
+              
+              <div className="mb-8">
+                <div className="flex items-start gap-4 mb-2">
+                  <div className="bg-white p-2 rounded-full text-primary mt-1">
+                    <MapPin size={20} />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-1">Adres</h4>
+                    <p className="text-primary-foreground/90 text-sm leading-relaxed">
+                      AC Cleaning<br />
+                      Industrielaan 12, 8400 Oostende<br />
+                      Actief in Oostende & omgeving
+                    </p>
+                  </div>
                 </div>
-              </li>
-              <li className="flex items-start gap-4">
-                <CheckCircle2 className="text-secondary shrink-0 mt-1" size={24} />
-                <div>
-                  <h4 className="font-bold mb-1">Transparent Pricing</h4>
-                  <p className="text-primary-foreground/70 text-sm">No hidden fees. You'll know exactly what you're paying before we start.</p>
+              </div>
+
+              <div className="mb-8">
+                <div className="flex items-start gap-4 mb-2">
+                  <div className="bg-white p-2 rounded-full text-primary mt-1">
+                    <Phone size={20} />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-1">Contact</h4>
+                    <p className="text-primary-foreground/90 text-sm leading-relaxed">
+                      +32 486 34 10 12<br />
+                      info@accleaning.be
+                    </p>
+                  </div>
                 </div>
-              </li>
-              <li className="flex items-start gap-4">
-                <CheckCircle2 className="text-secondary shrink-0 mt-1" size={24} />
-                <div>
-                  <h4 className="font-bold mb-1">Peace of Mind</h4>
-                  <p className="text-primary-foreground/70 text-sm">Relax knowing your home is in the hands of vetted, insured professionals.</p>
+              </div>
+
+              <div className="mb-10">
+                <div className="flex items-start gap-4 mb-2">
+                  <div className="bg-white p-2 rounded-full text-primary mt-1">
+                    <Clock size={20} />
+                  </div>
+                  <div className="w-full">
+                    <h4 className="font-bold text-lg mb-2">Openingsuren</h4>
+                    <div className="flex justify-between text-sm text-primary-foreground/90 mb-1">
+                      <span>Maandag - Vrijdag</span>
+                      <span>10:00 - 20:00</span>
+                    </div>
+                    <div className="flex justify-between text-sm text-primary-foreground/90 mb-1">
+                      <span>Zaterdag</span>
+                      <span>10:00 - 16:00</span>
+                    </div>
+                    <div className="flex justify-between text-sm text-primary-foreground/90">
+                      <span>Zondag</span>
+                      <span>Gesloten</span>
+                    </div>
+                  </div>
                 </div>
-              </li>
-            </ul>
-          </div>
-        </motion.div>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-lg mb-4">Volg ons</h4>
+                <div className="flex items-center gap-3">
+                  <a href="#" className="bg-white text-primary p-2 rounded-full hover:bg-white/90 transition-colors">
+                    <Instagram size={20} />
+                  </a>
+                  <a href="#" className="bg-white text-primary p-2 rounded-full hover:bg-white/90 transition-colors">
+                    <Facebook size={20} />
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </motion.div>
+
+        </div>
       </div>
     </section>
   );
