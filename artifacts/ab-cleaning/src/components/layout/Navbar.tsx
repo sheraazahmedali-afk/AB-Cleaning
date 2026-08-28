@@ -83,7 +83,7 @@ export function Navbar() {
               key={link.name}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="py-1 text-sm font-medium text-foreground transition-colors hover:text-primary"
+              className="py-1 text-base font-medium text-foreground transition-colors hover:text-primary"
             >
               {link.name}
             </a>
