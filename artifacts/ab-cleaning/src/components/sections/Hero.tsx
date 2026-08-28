@@ -11,6 +11,7 @@ import heroKitchenDuplicate from '@assets/5e5afd932c9b80cbea0111585ea73a5c503827
 import statTile from '@assets/Rectangle_51_1787921515273.png';
 import trophyIcon from '@assets/Vector_1787921515273.svg';
 import shieldIcon from '@assets/Group_33885_1787921515274.svg';
+import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 
 export function Hero() {
   return (
@@ -47,7 +48,8 @@ export function Hero() {
             
             <a 
               href="#quote" 
-              className="group mb-5 inline-flex items-center gap-2 rounded-[16px] bg-cta px-4 py-2.5 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:bg-cta/90 sm:rounded-[18px] sm:px-5 sm:py-3"
+              className="group mb-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:px-5 sm:py-3"
+              style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
             >
               Offerte aanvragen
               <SiteArrow className="w-[18px] transition-transform group-hover:translate-x-0.5" />

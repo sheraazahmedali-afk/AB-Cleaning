@@ -1,6 +1,7 @@
 import { BadgeCheck, MessageCircle, Zap } from 'lucide-react';
 import { SiteArrow } from '@/components/ui/site-arrow';
 import { motion } from 'framer-motion';
+import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 import approachImage from '@assets/17223c0d1a10326c19e342f92124929d1ed91d17_1787917869686.png';
 
 const BENEFITS = [
@@ -74,7 +75,8 @@ export function HowItWorks() {
 
           <a
             href="#quote"
-            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-cta px-4 py-2.5 text-xs font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:bg-cta/90 sm:rounded-[18px] sm:py-3"
+            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:py-3"
+            style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
           >
             Offerte aanvragen
             <SiteArrow className="w-[18px] transition-transform group-hover:translate-x-0.5" />

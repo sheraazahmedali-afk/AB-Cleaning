@@ -6,6 +6,7 @@ import phoneIcon from '@assets/Group_33967_1787919191418.svg';
 import locationIcon from '@assets/Group_33968_1787919191421.svg';
 import emailIcon from '@assets/Group_33969_1787919191421.svg';
 import availabilityIcon from '@assets/Group_33970_1787919191422.svg';
+import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 
 const inputClassName =
   'mt-1 h-8 w-full rounded-[4px] border border-[#E1D7BD] bg-transparent px-2 text-[10px] text-foreground outline-none placeholder:text-foreground/35 focus:border-primary focus:ring-1 focus:ring-primary/30 sm:h-9 sm:text-xs';
@@ -58,7 +59,8 @@ export function QuoteRequest() {
 
           <a
             href="#quote-form"
-            className="mt-5 inline-flex items-center gap-2 rounded-[16px] bg-cta px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+            className="mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+            style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
           >
             Start bericht
             <SiteArrow className="w-[18px]" />
@@ -149,7 +151,8 @@ export function QuoteRequest() {
 
             <button
               type="submit"
-              className="mt-3 inline-flex items-center gap-2 rounded-[16px] bg-cta px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+              className="mt-3 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-sm"
+              style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
             >
               {submitted ? 'Aanvraag verzonden' : 'Verstuur aanvraag'}
               <SiteArrow className="w-[18px]" />

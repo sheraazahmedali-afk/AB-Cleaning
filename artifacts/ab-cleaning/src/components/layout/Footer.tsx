@@ -1,5 +1,6 @@
 import { Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import { SiteArrow } from '@/components/ui/site-arrow';
+import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 
 const quickLinks = [
   ['Home', '#home'],
@@ -42,7 +43,8 @@ export function Footer() {
         </p>
         <a
           href="#quote"
-          className="mt-4 inline-flex items-center gap-1.5 rounded-[16px] bg-cta px-4 py-2.5 text-[10px] font-medium text-cta-foreground transition-transform hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 focus-visible:ring-offset-primary sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-xs"
+          className="mt-4 inline-flex items-center gap-1.5 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-[10px] font-medium text-cta-foreground transition-transform hover:scale-[1.03] hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2 focus-visible:ring-offset-primary sm:rounded-[18px] sm:px-5 sm:py-3 sm:text-xs"
+          style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
         >
           Offerte aanvragen
           <SiteArrow className="w-[18px]" />
