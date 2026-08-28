@@ -19,9 +19,9 @@ function ContactDetail({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex items-center gap-2 text-base text-foreground">
-      <img src={icon} alt="" aria-hidden="true" className="h-[13px] w-[13px] object-contain" />
-      <span>{children}</span>
+    <div className="flex min-w-0 items-center gap-2 text-[1.2rem] font-bold leading-tight text-foreground">
+      <img src={icon} alt="" aria-hidden="true" className="h-[1.4rem] w-[1.4rem] shrink-0 object-contain" />
+      <span className="min-w-0 break-words">{children}</span>
     </div>
   );
 }
@@ -42,7 +42,7 @@ export function QuoteRequest() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-[540px]"
+          className="w-full max-w-[720px]"
         >
           <div className="mb-3 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-base font-medium text-primary-foreground">
             Gratis &amp; Vrijblijvend
@@ -66,7 +66,7 @@ export function QuoteRequest() {
             <SiteArrow className="w-[16px]" />
           </a>
 
-          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 sm:mt-7">
+          <div className="mt-6 grid w-full grid-cols-2 gap-x-6 gap-y-4 sm:mt-7 sm:gap-x-8">
             <ContactDetail icon={phoneIcon}>0465 44 18 12</ContactDetail>
             <ContactDetail icon={emailIcon}>abcleaning@outlook.be</ContactDetail>
             <ContactDetail icon={locationIcon}>Eenrichtingsstraat 50 8400 Oostende</ContactDetail>
