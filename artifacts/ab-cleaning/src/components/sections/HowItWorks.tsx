@@ -40,7 +40,7 @@ export function HowItWorks() {
             Betrouwbaar, Ervaren En Lokaal
           </h2>
 
-          <p className="mt-3 max-w-[620px] text-sm leading-[1.35] text-foreground/80 sm:text-base">
+          <p className="mt-3 max-w-[620px] text-base leading-[1.35] text-foreground/80">
             Wij werken efficiënt en stemmen onze service volledig af op uw specifieke wensen en planning.
           </p>
 
@@ -61,10 +61,10 @@ export function HowItWorks() {
                     <Icon size={12} strokeWidth={2} />
                   </div>
                   <div>
-                    <h3 className="font-sans text-xs font-medium leading-tight text-foreground sm:text-sm">
+                    <h3 className="font-sans text-base font-medium leading-tight text-foreground">
                       {benefit.title}
                     </h3>
-                    <p className="mt-0.5 max-w-[560px] text-[10px] leading-[1.25] text-foreground/75 sm:text-xs">
+                    <p className="mt-0.5 max-w-[560px] text-base leading-[1.25] text-foreground/75">
                       {benefit.description}
                     </p>
                   </div>
@@ -75,7 +75,7 @@ export function HowItWorks() {
 
           <a
             href="#quote"
-            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-xs font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:py-3"
+            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-transparent bg-no-repeat px-4 py-2.5 text-base font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 sm:rounded-[18px] sm:py-3 sm:text-[1.1rem]"
             style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
           >
             Offerte aanvragen
