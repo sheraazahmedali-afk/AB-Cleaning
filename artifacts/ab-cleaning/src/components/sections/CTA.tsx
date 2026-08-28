@@ -3,7 +3,6 @@ import phoneIcon from '@assets/Group_33910_1787917988995.svg';
 import discussIcon from '@assets/Group_33909_1787917988995.svg';
 import calendarIcon from '@assets/Group_33911_1787917988995.svg';
 import resultIcon from '@assets/Group_33912_1787917988996.svg';
-import processArrow from '@assets/Group_33971_1787918462562.svg';
 
 const STEPS = [
   {
@@ -27,6 +26,34 @@ const STEPS = [
     icon: resultIcon,
   },
 ];
+
+function ProcessArrow() {
+  return (
+    <svg
+      viewBox="0 0 220 60"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      className="pointer-events-none absolute left-[calc(50%+36px)] top-0 hidden h-[60px] w-[calc(100%-72px)] lg:block"
+    >
+      <path
+        d="M 8 43 C 50 3, 170 3, 212 43"
+        fill="none"
+        stroke="white"
+        strokeWidth="2.5"
+        strokeDasharray="5 5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M 202 35 L 212 43 L 201 48"
+        fill="none"
+        stroke="white"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
 export function CTA() {
   return (
@@ -62,18 +89,13 @@ export function CTA() {
                 className="relative flex flex-col items-center text-center"
               >
                 {index < STEPS.length - 1 && (
-                  <img
-                    src={processArrow}
-                    alt=""
-                    aria-hidden="true"
-                    className="pointer-events-none absolute left-[calc(50%+36px)] top-[-8px] hidden h-auto w-[calc(100%-72px)] max-w-[247px] lg:block"
-                  />
+                  <ProcessArrow />
                 )}
 
-                <div className="flex h-[52px] w-[52px] items-center justify-center rounded-[8px] bg-white">
-                  <img src={step.icon} alt="" className="h-7 w-7 object-contain" />
+                <div className="flex h-[64px] w-[64px] items-center justify-center rounded-[10px] bg-white">
+                  <img src={step.icon} alt="" className="h-8 w-8 object-contain" />
                 </div>
-                <h3 className="mt-4 text-xs font-medium leading-tight text-primary-foreground sm:text-sm">
+                <h3 className="mt-4 text-base font-medium leading-tight text-primary-foreground">
                   {step.title}
                 </h3>
                 <p className="mt-1 max-w-[180px] text-[9px] leading-[1.25] text-primary-foreground/90 sm:text-[10px]">
