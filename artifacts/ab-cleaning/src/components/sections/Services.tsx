@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react';
+import { SiteArrow } from '@/components/ui/site-arrow';
 import { motion } from 'framer-motion';
 import serviceHoliday from '@assets/bae99f324a3bada72b0897ff9239462b678306f0_1787917527781.jpg';
 import serviceOffice from '@assets/96767c2114976c0f78b07718dc6faecaf59efc9f_1787917527780.jpg';
@@ -55,16 +55,16 @@ const SERVICES = [
 export function Services() {
   return (
     <section id="diensten" className="bg-background py-16 sm:py-20 lg:py-24">
-      <div className="container mx-auto max-w-[1400px] px-6 lg:px-12">
+      <div className="container mx-auto max-w-[1720px] px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
         >
-          <div className="mb-3 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-[10px] font-medium text-primary-foreground">
+          <div className="mb-3 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-xs font-medium text-primary-foreground">
             Onze Diensten
           </div>
-          <h2 className="border-b border-border/70 pb-4 font-sans text-[25px] font-normal leading-none tracking-[-0.045em] text-foreground sm:text-[36px] lg:text-[44px]">
+          <h2 className="border-b border-border/70 pb-4 font-sans text-[28px] font-normal leading-none tracking-[-0.045em] text-foreground sm:text-[42px] lg:text-[56px]">
             Deskundige Reiniging Op Maat
           </h2>
         </motion.div>
@@ -84,15 +84,15 @@ export function Services() {
               </div>
 
               <div className="min-w-0">
-                <h3 className="font-sans text-[14px] font-medium leading-tight tracking-[-0.025em] text-foreground sm:text-lg lg:text-xl">
+                <h3 className="font-sans text-[15px] font-medium leading-tight tracking-[-0.025em] text-foreground sm:text-lg lg:text-2xl">
                   {service.title}
                 </h3>
-                <p className="mt-1 line-clamp-2 text-[8px] leading-[1.25] text-foreground/75 sm:text-[11px] lg:text-xs">
+                <p className="mt-1 line-clamp-2 text-[10px] leading-[1.25] text-foreground/75 sm:text-xs lg:text-sm">
                   {service.description}
                 </p>
                 <div className="mt-2 flex flex-wrap gap-1">
                   {service.tags.map((tag) => (
-                    <span key={tag} className="rounded-[3px] bg-secondary/70 px-1.5 py-1 text-[7px] leading-none text-foreground/70 sm:text-[9px]">
+                    <span key={tag} className="rounded-[3px] bg-secondary/70 px-1.5 py-1 text-[8px] leading-none text-foreground/70 sm:text-[10px]">
                       {tag}
                     </span>
                   ))}
@@ -100,11 +100,11 @@ export function Services() {
               </div>
 
               <a
-                href="#contact"
+                href="#quote"
                 aria-label={`Meer informatie over ${service.title}`}
                 className="flex h-9 w-9 items-center justify-center rounded-[6px] bg-primary text-primary-foreground transition-transform hover:scale-105"
               >
-                <ArrowUpRight size={16} strokeWidth={2} />
+                <SiteArrow color="light" className="w-[15px] rotate-45" />
               </a>
             </motion.article>
           ))}

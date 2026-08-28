@@ -1,4 +1,5 @@
-import { BadgeCheck, MessageCircle, Zap, ArrowRight } from 'lucide-react';
+import { BadgeCheck, MessageCircle, Zap } from 'lucide-react';
+import { SiteArrow } from '@/components/ui/site-arrow';
 import { motion } from 'framer-motion';
 import approachImage from '@assets/17223c0d1a10326c19e342f92124929d1ed91d17_1787917869686.png';
 
@@ -23,22 +24,22 @@ const BENEFITS = [
 export function HowItWorks() {
   return (
     <section id="kwaliteit" className="bg-background py-16 sm:py-20 lg:py-24">
-      <div className="container mx-auto grid max-w-[1400px] items-start gap-10 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:px-12">
+      <div className="container mx-auto grid max-w-[1720px] items-start gap-10 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:px-12">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         >
-          <div className="mb-4 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-[10px] font-medium text-primary-foreground">
+          <div className="mb-4 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-xs font-medium text-primary-foreground">
             Onze Aanpak
           </div>
 
-          <h2 className="max-w-[600px] font-sans text-[38px] font-normal leading-[1.02] tracking-[-0.05em] text-foreground sm:text-[44px]">
+          <h2 className="max-w-[700px] font-sans text-[36px] font-normal leading-[1.02] tracking-[-0.05em] text-foreground sm:text-[48px] lg:text-[56px]">
             Betrouwbaar, Ervaren En Lokaal
           </h2>
 
-          <p className="mt-3 max-w-[540px] text-xs leading-[1.35] text-foreground/80 sm:text-[13px]">
+          <p className="mt-3 max-w-[620px] text-sm leading-[1.35] text-foreground/80 sm:text-base">
             Wij werken efficiënt en stemmen onze service volledig af op uw specifieke wensen en planning.
           </p>
 
@@ -59,10 +60,10 @@ export function HowItWorks() {
                     <Icon size={12} strokeWidth={2} />
                   </div>
                   <div>
-                    <h3 className="font-sans text-[11px] font-medium leading-tight text-foreground sm:text-xs">
+                    <h3 className="font-sans text-xs font-medium leading-tight text-foreground sm:text-sm">
                       {benefit.title}
                     </h3>
-                    <p className="mt-0.5 max-w-[510px] text-[9px] leading-[1.25] text-foreground/75 sm:text-[10px]">
+                    <p className="mt-0.5 max-w-[560px] text-[10px] leading-[1.25] text-foreground/75 sm:text-xs">
                       {benefit.description}
                     </p>
                   </div>
@@ -72,11 +73,11 @@ export function HowItWorks() {
           </div>
 
           <a
-            href="#contact"
-            className="group mt-5 inline-flex items-center gap-2 rounded-lg bg-cta px-4 py-2 text-[10px] font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:bg-cta/90"
+            href="#quote"
+            className="group mt-5 inline-flex items-center gap-2 rounded-[16px] bg-cta px-4 py-2.5 text-xs font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:bg-cta/90 sm:rounded-[18px] sm:py-3"
           >
             Offerte aanvragen
-            <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
+            <SiteArrow className="w-[18px] transition-transform group-hover:translate-x-0.5" />
           </a>
         </motion.div>
 

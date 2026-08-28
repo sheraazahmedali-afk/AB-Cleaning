@@ -9,7 +9,7 @@ const NAV_LINKS = [
   { name: 'Over Ons', href: '#over-ons' },
   { name: 'Reviews', href: '#reviews' },
   { name: 'FAQ', href: '#faq' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Contact', href: '#quote' },
 ];
 
 export function Navbar() {
@@ -36,7 +36,15 @@ export function Navbar() {
 
     const target = document.querySelector(href);
     if (target) {
-      target.scrollIntoView({ behavior: 'smooth' });
+      const scrollToTarget = () => {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+
+      if (isMobileMenuOpen) {
+        window.setTimeout(scrollToTarget, 260);
+      } else {
+        scrollToTarget();
+      }
     }
   };
 
@@ -48,7 +56,7 @@ export function Navbar() {
           : 'bg-background py-4 border-b border-border/60'
       }`}
     >
-      <div className="container mx-auto flex max-w-[1400px] items-center px-6 lg:px-[52px]">
+      <div className="container mx-auto flex max-w-[1720px] items-center px-6 lg:px-[52px]">
         <Link href="/" className="group flex items-center">
           <div className="relative h-12 w-[68px] overflow-hidden mix-blend-multiply transition-transform group-hover:scale-105">
             <img
@@ -66,7 +74,7 @@ export function Navbar() {
               key={link.name}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="py-1 text-[10px] font-medium text-foreground transition-colors hover:text-primary"
+              className="py-1 text-sm font-medium text-foreground transition-colors hover:text-primary"
             >
               {link.name}
             </a>
@@ -75,8 +83,8 @@ export function Navbar() {
 
         {/* Call Us */}
         <div className="hidden flex-col items-end md:flex">
-          <span className="mb-0.5 text-[10px] font-medium text-foreground/70">Call Us</span>
-          <a href="tel:0465441812" className="text-[10px] font-bold text-foreground transition-colors hover:text-primary">
+          <span className="mb-0.5 text-xs font-medium text-foreground/70">Call Us</span>
+          <a href="tel:0465441812" className="text-sm font-bold text-foreground transition-colors hover:text-primary">
             0465 44 18 12
           </a>
         </div>
