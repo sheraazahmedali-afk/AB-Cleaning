@@ -84,7 +84,7 @@ export function Services() {
               </div>
 
               <div className="min-w-0">
-                <h3 className="font-sans text-[15px] font-medium leading-tight tracking-[-0.025em] text-foreground sm:text-lg lg:text-2xl">
+                <h3 className="break-words font-sans text-[32px] font-medium leading-[0.98] tracking-[-0.035em] text-foreground sm:text-[40px] lg:text-[50px]">
                   {service.title}
                 </h3>
                 <p className="mt-1 line-clamp-2 text-[10px] leading-[1.25] text-foreground/75 sm:text-xs lg:text-sm">
