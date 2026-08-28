@@ -1,9 +1,12 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, MapPin, Trophy, ShieldCheck } from 'lucide-react';
-import heroImg1 from '@assets/generated_images/service-deep.jpg';
-import heroImg2 from '@assets/generated_images/hero-living-room.jpg';
-import heroImg3 from '@assets/generated_images/service-standard.jpg';
-import heroImg4 from '@assets/generated_images/service-move.jpg';
+import heroKitchen from '@assets/5e5afd932c9b80cbea0111585ea73a5c503827db_1787917140401.jpg';
+import heroBalcony from '@assets/01e78e05ec779e3df19a43bf465cd3d1fb0dc05e_1787917140402.jpg';
+import heroBedroom from '@assets/dc0cf2389a79a52d90476e86da065e535ea17057_1787917140402.jpg';
+import heroBathroom from '@assets/6c2c789dfbe2fa4315a9c63576b3028953d642fa_1787917140403.jpg';
+import heroDoorway from '@assets/c502a9578ff19783a829cefaaf9bb0bbdf23adaa_1787917140403.jpg';
+import heroRoom from '@assets/21b55895d27905ef1437772ed7817fb25c4484cb_1787917140404.jpg';
+import heroKitchenDuplicate from '@assets/5e5afd932c9b80cbea0111585ea73a5c503827db_(1)_1787917140403.jpg';
 
 export function Hero() {
   return (
@@ -73,25 +76,32 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-          className="grid grid-cols-[0.8fr_1.65fr_0.8fr] gap-2.5 sm:gap-3"
+          className="space-y-2.5 sm:space-y-3"
         >
-          <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[210px] lg:h-[250px]">
-            <img src={heroImg1} alt="Schoonmaak keuken" className="h-full w-full object-cover" />
+          <div className="grid grid-cols-[0.8fr_1.65fr_0.8fr] gap-2.5 sm:gap-3">
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[250px]">
+              <img src={heroBathroom} alt="Badkamer" className="h-full w-full object-cover" />
+            </div>
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[250px]">
+              <img src={heroBedroom} alt="Slaapkamer" className="h-full w-full object-cover object-center" />
+            </div>
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[250px]">
+              <img src={heroBalcony} alt="Balkon met ramen" className="h-full w-full object-cover" />
+            </div>
           </div>
-          <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[210px] lg:h-[250px]">
-            <img src={heroImg3} alt="Opgeruimde slaapkamer" className="h-full w-full object-cover object-center" />
-          </div>
-          <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[210px] lg:h-[250px]">
-            <img src={heroImg4} alt="Lichte ruimte met ramen" className="h-full w-full object-cover" />
-          </div>
-          <div className="h-[112px] overflow-hidden rounded-[1rem] sm:h-[150px] lg:h-[190px]">
-            <img src={heroImg2} alt="Schoonmaak woonkamer" className="h-full w-full object-cover" />
-          </div>
-          <div className="h-[112px] overflow-hidden rounded-[1rem] sm:h-[150px] lg:h-[190px]">
-            <img src={heroImg1} alt="Schoonmaak keuken" className="h-full w-full object-cover object-bottom" />
-          </div>
-          <div className="h-[112px] overflow-hidden rounded-[1rem] sm:h-[150px] lg:h-[190px]">
-            <img src={heroImg3} alt="Opgeruimde slaapkamer" className="h-full w-full object-cover object-bottom" />
+          <div className="grid grid-cols-[1.45fr_1fr_1.45fr_1fr] gap-2.5 sm:gap-3">
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[190px]">
+              <img src={heroKitchen} alt="Woonruimte met keuken" className="h-full w-full object-cover" />
+            </div>
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[190px]">
+              <img src={heroRoom} alt="Lichte kamer" className="h-full w-full object-cover object-bottom" />
+            </div>
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[190px]">
+              <img src={heroKitchenDuplicate} alt="Woonruimte met keuken" className="h-full w-full object-cover" />
+            </div>
+            <div className="h-[154px] overflow-hidden rounded-[1rem] sm:h-[160px] xl:h-[190px]">
+              <img src={heroDoorway} alt="Deuren en ramen" className="h-full w-full object-cover object-bottom" />
+            </div>
           </div>
         </motion.div>
       </div>
