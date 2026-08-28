@@ -44,23 +44,23 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-background/95 py-2.5 shadow-sm backdrop-blur-md border-b border-border'
-          : 'bg-background py-2.5 border-b border-border/60'
+          ? 'bg-background/95 py-3 shadow-sm backdrop-blur-md border-b border-border'
+          : 'bg-background py-4 border-b border-border/60'
       }`}
     >
-      <div className="container mx-auto flex max-w-[1400px] items-center justify-between px-6 lg:px-12">
+      <div className="container mx-auto flex max-w-[1400px] items-center px-6 lg:px-[52px]">
         <Link href="/" className="group flex items-center">
-          <div className="relative h-12 w-[84px] overflow-hidden mix-blend-multiply transition-transform group-hover:scale-105">
+          <div className="relative h-12 w-[68px] overflow-hidden mix-blend-multiply transition-transform group-hover:scale-105">
             <img
               src={logo}
               alt="AB Cleaning"
-              className="absolute left-[-14px] top-[-8px] max-w-none w-[112px]"
+              className="absolute left-[-17px] top-[-11px] max-w-none w-[98px]"
             />
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-7 md:flex">
+        <nav className="ml-auto mr-14 hidden items-center gap-6 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.name}
