@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "AB Cleaning"
+description = "A polished, responsive cleaning service website based on the supplied Figma prototype, preserving the approved content while adding refined motion and accessible interactions."
+version = "1.0.0"
+id = "artifacts/ab-cleaning"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19837
+
+[services.development]
+run = "pnpm --filter @workspace/ab-cleaning run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ab-cleaning", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ab-cleaning/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19837"
+BASE_PATH = "/"
