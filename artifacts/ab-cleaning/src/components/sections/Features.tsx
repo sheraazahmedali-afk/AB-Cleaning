@@ -83,24 +83,24 @@ export function Features() {
             </p>
           </div>
 
-          <div className="mt-5 max-w-[310px] rounded-md bg-secondary/70 px-3 py-2">
-            <ul className="space-y-1.5">
+          <div className="mt-5 w-full max-w-[620px] rounded-[14px] bg-[#e7f2df] px-5 py-4">
+            <ul className="space-y-2.5">
               {CHECKLIST.map((item) => (
-                <li key={item} className="flex items-center gap-2 text-base leading-tight text-foreground/80">
-                  <CheckCircle2 size={14} className="shrink-0 text-primary" />
-                  <span>{item}</span>
+                <li key={item} className="flex items-center gap-3 text-base leading-tight text-foreground/80">
+                  <CheckCircle2 size={20} className="shrink-0 text-primary" />
+                  <span className="lg:whitespace-nowrap">{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div ref={statsRef} className="mt-5 grid max-w-[390px] grid-cols-2 gap-x-8 gap-y-4">
+          <div ref={statsRef} className="mt-5 grid w-full max-w-[620px] grid-cols-2 gap-x-12 gap-y-5">
             {STATS.map((stat) => (
-              <div key={stat.value + stat.label} className="flex items-center gap-2">
+              <div key={stat.value + stat.label} className="flex items-center gap-3">
                 <span className="font-sans text-3xl font-normal leading-none tracking-[-0.06em] text-foreground sm:text-4xl">
                   <AnimatedStat value={stat.value} suffix={stat.suffix} isInView={statsInView} />
                 </span>
-                <span className="text-base leading-[1.15] text-foreground/75">
+                <span className="text-sm leading-[1.1] text-foreground/75">
                   {stat.label}<br />{stat.detail}
                 </span>
               </div>
