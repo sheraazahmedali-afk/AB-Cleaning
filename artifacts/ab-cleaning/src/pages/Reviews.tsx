@@ -2,8 +2,6 @@ import { Clock3, Star } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
-import { SiteArrow } from '@/components/ui/site-arrow';
-import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 
 const REVIEWS = [
   {
@@ -49,9 +47,6 @@ const REVIEWS = [
     tone: 'bg-[#D9E6CF]',
   },
 ];
-
-const actionClass =
-  'group inline-flex items-center justify-center gap-2 rounded-[15px] bg-transparent bg-no-repeat px-5 py-3 text-sm font-medium text-cta-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta focus-visible:ring-offset-2';
 
 function ReviewStars({ size = 16 }: { size?: number }) {
   return (
@@ -169,38 +164,6 @@ export default function Reviews() {
           </div>
         </section>
 
-        <section className="bg-background px-6 pb-16 pt-16 sm:pb-20 sm:pt-20 lg:px-12 lg:pb-28 lg:pt-28">
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
-            className="container relative mx-auto max-w-[1720px] overflow-hidden rounded-[1.25rem] bg-primary px-6 py-12 text-center text-primary-foreground sm:px-10 sm:py-16 lg:px-12 lg:py-20"
-          >
-            <div className="pointer-events-none absolute left-1/2 top-[-0.25em] -translate-x-1/2 whitespace-nowrap font-sans text-[clamp(5rem,18vw,17rem)] font-semibold leading-none tracking-[-0.09em] text-white/10">
-              START
-            </div>
-            <div className="relative z-10">
-              <div className="mb-4 inline-flex items-center rounded-md bg-cta px-2.5 py-1 text-xs font-medium text-cta-foreground sm:text-sm">
-                Persoonlijk Contact
-              </div>
-              <h2 className="mx-auto max-w-[900px] font-sans text-[36px] font-normal leading-[1.02] tracking-[-0.05em] sm:text-[52px] lg:text-[62px]">
-                Klaar om te ervaren wat onze klanten al weten?
-              </h2>
-              <p className="mx-auto mt-4 max-w-[600px] text-sm leading-[1.45] text-primary-foreground/90 sm:text-base">
-                Ook genieten van een frisse, verzorgde ruimte? Neem contact op en ontdek wat AB Cleaning voor u kan betekenen.
-              </p>
-              <a
-                href="/#quote"
-                className={`${actionClass} mt-7`}
-                style={{ backgroundImage: `url(${ctaShape})`, backgroundSize: '100% 100%' }}
-              >
-                Neem contact op
-                <SiteArrow className="w-[18px]" />
-              </a>
-            </div>
-          </motion.div>
-        </section>
       </main>
 
       <Footer />
