@@ -1,0 +1,37 @@
+Create a 'Veelgestelde Vragen' (FAQ) page at https://www.ab-cleaning.be/veelgestelde-vragen using the exact homepage design system (same colors, typography, header, footer, buttons, spacing).
+
+Content sections:
+
+Hero image banner — label 'FAQ', heading 'Veelgestelde Vragen', text 'Vind snel antwoorden op de meest gestelde vragen over onze schoonmaakdiensten.'
+Accordion-style FAQ grouped under 5 category headings, each with expandable Q&A:
+
+Algemene vragen
+
+Hoe kan ik een offerte aanvragen of een afspraak maken? — Via online contactformulier, email, bellen of WhatsApp op 0465 44 18 12. Reactie binnen 24 uur.
+Zijn jullie verzekerd voor eventuele schade? — Ja, volledig verzekerd via bedrijfsaansprakelijkheidsverzekering.
+Nemen jullie zelf materialen mee? — Ja, alle professionele en milieuvriendelijke middelen worden meegebracht.
+
+Vakantiewoningen & Airbnb's
+
+Kunnen jullie flexibel schoonmaken tijdens wisseldagen? — Ja, planning wordt afgestemd op strak tijdsbestek (10:00-15:00).
+Verzorgen jullie linnen- en wasservice? — Ja, beddengoed en handdoeken wassen + bedden opmaken.
+Worden schade of achtergelaten spullen doorgegeven? — Ja, controleronde bij binnenkomst met foto's en terugkoppeling.
+
+Kantoorschoonmaak
+
+Schoonmaken jullie tijdens of buiten kantoortijden? — In overleg, ook vroege ochtend/avond mogelijk.
+Krijgen wij een vaste schoonmaker? — Ja, vaste gezichten voor continuïteit, met vervanging bij afwezigheid.
+Beschikbaar voor periodiek onderhoud? — Ja, incl. dieptereiniging sanitair/keuken en glasbewassing.
+
+Glasbewassing
+
+Hoe wassen jullie de ramen? — Handmatig en met telescoopsysteem (osmosewater), streeploos zonder chemische zeep.
+Worden kozijnen ook schoongemaakt? — Ja, kozijnen en vensterbanken buitenkant inbegrepen.
+Wat gebeurt er bij regen? — Lichte regen: doorgang. Zware storm: afspraak wordt verzet.
+
+Oplevering, Renovatie & Opritten
+
+Wat houdt een nieuwbouw/na-renovatie schoonmaak in? — Verwijderen cementsluier, verf/kitresten, bouwstof, stickerschade; volledig stof- en vetvrij.
+Kunnen jullie opritten en terrassen reinigen? — Ja, hogedruk/lagedruktechnieken tegen mos, onkruid, groene aanslag.
+Op welke termijn kan opleverschoonmaak worden ingepland? — Flexibel, tijdig contact opnemen voor gewenste datum.
+Closing CTA — 'Heb je nog een vraag?' with text about phone/email/WhatsApp, 'Bel: 0465 44 18 12' and 'Stuur bericht' buttons, plus working hours line.

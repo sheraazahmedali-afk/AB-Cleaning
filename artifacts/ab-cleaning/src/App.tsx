@@ -7,6 +7,7 @@ import NotFound from '@/pages/not-found';
 import Home from '@/pages/Home';
 import About from '@/pages/About';
 import Reviews from '@/pages/Reviews';
+import Faq from '@/pages/Faq';
 import {
   Route,
   Switch,
@@ -23,6 +24,7 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/over-ons" component={About} />
         <Route path="/reviews" component={Reviews} />
+        <Route path="/veelgestelde-vragen" component={Faq} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>
