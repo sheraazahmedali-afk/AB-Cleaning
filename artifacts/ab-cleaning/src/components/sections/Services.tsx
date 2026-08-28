@@ -92,7 +92,7 @@ export function Services() {
                 </p>
                 <div className="mt-2 flex flex-wrap gap-1">
                   {service.tags.map((tag) => (
-                    <span key={tag} className="rounded-[3px] bg-secondary/70 px-1.5 py-1 text-[8px] leading-none text-foreground/70 sm:text-[10px]">
+                    <span key={tag} className="rounded-[7px] bg-[#DCE8CC] px-4 py-2 text-sm leading-tight text-foreground/75">
                       {tag}
                     </span>
                   ))}
