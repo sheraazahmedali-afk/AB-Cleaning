@@ -6,6 +6,7 @@ import { Services } from '@/components/sections/Services';
 import { HowItWorks } from '@/components/sections/HowItWorks';
 import { CTA } from '@/components/sections/CTA';
 import { Testimonials } from '@/components/sections/Testimonials';
+import { QuoteRequest } from '@/components/sections/QuoteRequest';
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <HowItWorks />
         <CTA />
         <Testimonials />
+        <QuoteRequest />
       </main>
       <Footer />
     </div>
