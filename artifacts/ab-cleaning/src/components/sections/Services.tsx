@@ -104,7 +104,7 @@ export function Services() {
                 aria-label={`Meer informatie over ${service.title}`}
                 className="flex h-9 w-9 items-center justify-center rounded-[6px] bg-primary text-primary-foreground transition-transform hover:scale-105"
               >
-                <SiteArrow color="light" className="w-[15px] rotate-45" />
+                <SiteArrow color="light" className="w-[15px] -rotate-45" />
               </a>
             </motion.article>
           ))}
