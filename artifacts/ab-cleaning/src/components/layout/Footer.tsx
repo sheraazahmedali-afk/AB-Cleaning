@@ -24,7 +24,7 @@ export function Footer() {
     <footer className="relative overflow-hidden bg-primary px-6 pb-4 pt-12 text-primary-foreground sm:px-8 sm:pt-16 lg:px-12 lg:pt-20">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-0 top-[-0.12em] w-full whitespace-nowrap text-center font-sans text-[clamp(6rem,25vw,30rem)] font-semibold leading-none tracking-[-0.09em] text-[#126b1a]/55"
+        className="pointer-events-none absolute left-0 top-[-0.12em] w-full whitespace-nowrap text-center font-sans text-[clamp(6rem,25vw,30rem)] font-semibold leading-none tracking-[-0.09em] text-white/10"
       >
         CLEANING
       </div>
