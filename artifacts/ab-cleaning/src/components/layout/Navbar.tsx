@@ -3,6 +3,8 @@ import { Link, useLocation } from 'wouter';
 import { Menu, X, Sparkles, Leaf } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import logo from '@assets/ABcleaning_Logo_website_1787916165240.png';
+import phoneTile from '@assets/Rectangle_6_1787924486524.png';
+import phoneIcon from '@assets/Vector_1787924486524.svg';
 
 const NAV_LINKS = [
   { name: 'Diensten', href: '#diensten' },
@@ -82,11 +84,17 @@ export function Navbar() {
         </nav>
 
         {/* Call Us */}
-        <div className="hidden flex-col items-end md:flex">
-          <span className="mb-0.5 text-xs font-medium text-foreground/70">Call Us</span>
-          <a href="tel:0465441812" className="text-sm font-bold text-foreground transition-colors hover:text-primary">
-            0465 44 18 12
-          </a>
+        <div className="hidden items-center gap-2 md:flex">
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-[8px]">
+            <img src={phoneTile} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full" />
+            <img src={phoneIcon} alt="" aria-hidden="true" className="relative h-4 w-4" />
+          </div>
+          <div className="flex flex-col items-end">
+            <span className="mb-0.5 text-xs font-medium text-foreground/70">Call Us</span>
+            <a href="tel:0465441812" className="text-sm font-bold text-foreground transition-colors hover:text-primary">
+              0465 44 18 12
+            </a>
+          </div>
         </div>
 
         {/* Mobile Toggle */}
@@ -119,11 +127,17 @@ export function Navbar() {
                   {link.name}
                 </a>
               ))}
-              <div className="flex flex-col py-2 mt-2">
-                <span className="text-xs text-foreground/70 font-medium">Call Us</span>
-                <a href="tel:0465441812" className="text-lg font-bold text-foreground">
-                  0465 44 18 12
-                </a>
+              <div className="mt-2 flex items-center gap-2 py-2">
+                <div className="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-[8px]">
+                  <img src={phoneTile} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full" />
+                  <img src={phoneIcon} alt="" aria-hidden="true" className="relative h-4 w-4" />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-xs font-medium text-foreground/70">Call Us</span>
+                  <a href="tel:0465441812" className="text-lg font-bold text-foreground">
+                    0465 44 18 12
+                  </a>
+                </div>
               </div>
             </nav>
           </motion.div>
