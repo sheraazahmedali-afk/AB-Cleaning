@@ -1,70 +1,112 @@
+import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, ArrowRight } from 'lucide-react';
-import serviceStandard from '@assets/generated_images/service-standard.jpg';
-import serviceDeep from '@assets/generated_images/service-deep.jpg';
-import serviceMove from '@assets/generated_images/service-move.jpg';
+import serviceHoliday from '@assets/bae99f324a3bada72b0897ff9239462b678306f0_1787917527781.jpg';
+import serviceOffice from '@assets/96767c2114976c0f78b07718dc6faecaf59efc9f_1787917527780.jpg';
+import serviceShared from '@assets/9d2413a893ece6da3bf4439404736a5fc5c5c430_1787917527782.jpg';
+import serviceTerrace from '@assets/dbac4142e8b7afcacdb7f7844e5434616e57c600_1787917527782.jpg';
+import servicePostBuild from '@assets/af351883022878b3e01e9361edbc7efff065a336_1787917527781.jpg';
+import serviceWindows from '@assets/b0ee8de4a62674e5ac63332aff211de25aaae898_1787917527781.jpg';
 
 const SERVICES = [
   {
-    id: 'ramen',
-    title: 'Ramenwassen',
-    description: 'Streeploze ramen voor een helder...',
-    image: serviceStandard,
+    title: "Vakantiehuizen / Airbnb's",
+    description: 'Professionele schoonmaak voor uw vakantiewoning of Airbnb, wij zorgen voor een zorgeloze start en een frisse uitstraling.',
+    tags: ['Nette afwerking', 'Wegwerpvriendelijk', 'Aandacht voor details'],
+    image: serviceHoliday,
+    alt: 'Lege vakantiewoning met ramen',
   },
   {
-    id: 'kantoren',
     title: 'Kantoren',
-    description: 'Schone en frisse werkom...',
-    image: serviceDeep,
+    description: 'Zorg voor een professionele en hygiënische werkomgeving waar u en uw team prettig kunnen werken.',
+    tags: ['Nette werkplekken', 'Verzorgde uitstraling', 'Aangepast onderhoud'],
+    image: serviceOffice,
+    alt: 'Kantoor met bureaus en ramen',
   },
   {
-    id: 'gemeenschappelijk',
-    title: 'Gemeenschappelijke delen',
-    description: 'Professionele reiniging voor gebouwen...',
-    image: serviceMove,
-  }
+    title: 'Gemene Delen',
+    description: 'Trappenhal, gangen en gemeenschappelijke ruimtes netjes, fris en verzorgd voor elke bewoner.',
+    tags: ['Nette gemeenschappelijke', 'Wegwerpvriendelijk', 'Aangenaam resultaat'],
+    image: serviceShared,
+    alt: 'Gemeenschappelijk balkon',
+  },
+  {
+    title: 'Opritten & Terras',
+    description: 'Terras en oprit professioneel gereinigd zodat elke buitenruimte opnieuw verzorgd en uitnodigend oogt.',
+    tags: ['Natte afwerking', 'Veilig toegankelijk', 'Aangenaam resultaat'],
+    image: serviceTerrace,
+    alt: 'Terras met railing',
+  },
+  {
+    title: 'Schoonmaak Na Bouw',
+    description: 'Wij maken uw ruimte schoon na bouwwerken en verwijderen stof en resten voor een nette oplevering.',
+    tags: ['Na bouwreiniging', 'Weg met bouwstof', 'Afgewerkt resultaat'],
+    image: servicePostBuild,
+    alt: 'Ruimte na bouwwerken',
+  },
+  {
+    title: 'Ramen Wassen',
+    description: 'Streeploze ramen met zorg voor elk raam, kozijn en glasoppervlak voor een helder resultaat.',
+    tags: ['Nette afwerking', 'Wegwerpvriendelijk', 'Aangenaam resultaat'],
+    image: serviceWindows,
+    alt: 'Grote ramen met zicht op het terras',
+  },
 ];
 
 export function Services() {
   return (
-    <section id="diensten" className="py-24 bg-primary text-primary-foreground">
-      <div className="container mx-auto px-6 lg:px-12 max-w-[1400px]">
-        <div className="mb-16">
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="flex flex-col gap-2"
-          >
-            <span className="text-cta font-bold text-sm tracking-widest uppercase">— Onze diensten</span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-sans font-bold text-primary-foreground tracking-tight">
-              Ontdek onze<br />schoonmaakdiensten
-            </h2>
-          </motion.div>
-        </div>
+    <section id="diensten" className="bg-background py-16 sm:py-20 lg:py-24">
+      <div className="container mx-auto max-w-[1400px] px-6 lg:px-12">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+        >
+          <div className="mb-3 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-[10px] font-medium text-primary-foreground">
+            Onze Diensten
+          </div>
+          <h2 className="border-b border-border/70 pb-4 font-sans text-[25px] font-normal leading-none tracking-[-0.045em] text-foreground sm:text-[36px] lg:text-[44px]">
+            Deskundige Reiniging Op Maat
+          </h2>
+        </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="mt-3">
           {SERVICES.map((service, index) => (
-            <motion.div
-              key={service.id}
-              initial={{ opacity: 0, y: 30 }}
+            <motion.article
+              key={service.title}
+              initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: index * 0.15 }}
-              className="bg-card rounded-[2rem] overflow-hidden border border-border shadow-sm flex flex-col h-full group"
+              viewport={{ once: true, margin: '-50px' }}
+              transition={{ duration: 0.45, delay: index * 0.04 }}
+              className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_16px] items-center gap-4 border-b border-border/60 py-3 last:border-b-0 sm:gap-6 sm:py-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_20px] lg:gap-10"
             >
-              <div className="p-8 md:p-10 flex flex-col flex-grow">
-                <h3 className="font-sans font-bold text-2xl mb-3 text-foreground">{service.title}</h3>
-                <p className="text-foreground/70 mb-8 flex-grow leading-relaxed">{service.description}</p>
-                
-                <a 
-                  href="#contact"
-                  className="mt-auto w-12 h-12 bg-primary/10 text-primary rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <ArrowRight size={20} />
-                </a>
+              <div className="aspect-[1.9] overflow-hidden rounded-[0.85rem]">
+                <img src={service.image} alt={service.alt} className="h-full w-full object-cover" />
               </div>
-            </motion.div>
+
+              <div className="min-w-0">
+                <h3 className="font-sans text-[14px] font-medium leading-tight tracking-[-0.025em] text-foreground sm:text-lg lg:text-xl">
+                  {service.title}
+                </h3>
+                <p className="mt-1 line-clamp-2 text-[8px] leading-[1.25] text-foreground/75 sm:text-[11px] lg:text-xs">
+                  {service.description}
+                </p>
+                <div className="mt-2 flex flex-wrap gap-1">
+                  {service.tags.map((tag) => (
+                    <span key={tag} className="rounded-[3px] bg-secondary/70 px-1.5 py-1 text-[7px] leading-none text-foreground/70 sm:text-[9px]">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <a
+                href="#contact"
+                aria-label={`Meer informatie over ${service.title}`}
+                className="flex h-4 w-4 items-center justify-center rounded-[3px] bg-primary text-primary-foreground transition-transform hover:scale-110 sm:h-5 sm:w-5"
+              >
+                <ArrowUpRight size={10} strokeWidth={2.5} />
+              </a>
+            </motion.article>
           ))}
         </div>
       </div>
