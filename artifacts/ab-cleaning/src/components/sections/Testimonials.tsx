@@ -94,13 +94,13 @@ export function Testimonials() {
           viewport={{ once: true, margin: '-80px' }}
           className="mx-auto max-w-[620px] text-center"
         >
-          <div className="mb-3 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-xs font-medium text-primary-foreground">
+          <div className="mb-3 inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-base font-medium text-primary-foreground">
             Reviews
           </div>
           <h2 className="font-sans text-[36px] font-normal leading-none tracking-[-0.05em] text-foreground sm:text-[48px] lg:text-[56px]">
             Wat Klanten Zeggen
           </h2>
-          <p className="mt-3 text-xs leading-relaxed text-foreground/75 sm:text-sm">
+          <p className="mt-3 text-base leading-relaxed text-foreground/75">
             Ontdek waarom onze klanten voor ons kiezen.
           </p>
         </motion.div>
@@ -128,20 +128,20 @@ export function Testimonials() {
                   ))}
                 </div>
 
-                <p className="mt-3 line-clamp-7 text-[11px] leading-[1.42] text-foreground sm:text-xs lg:text-sm">
+                <p className="mt-3 line-clamp-7 text-base leading-[1.42] text-foreground">
                   {review.content}
                 </p>
 
                 <div className="mt-auto flex items-center gap-2.5 pt-3">
                   <div
-                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[11px] font-medium ${review.avatarClass}`}
+                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base font-medium ${review.avatarClass}`}
                     aria-hidden="true"
                   >
                     {review.initials}
                   </div>
                   <div>
-                    <h3 className="text-xs font-semibold leading-tight text-foreground sm:text-sm">{review.name}</h3>
-                    <p className="mt-0.5 text-[10px] leading-tight text-foreground/75 sm:text-xs">{review.role}</p>
+                    <h3 className="text-base font-semibold leading-tight text-foreground">{review.name}</h3>
+                    <p className="mt-0.5 text-base leading-tight text-foreground/75">{review.role}</p>
                   </div>
                 </div>
               </article>

@@ -52,13 +52,13 @@ export function CTA() {
           className="relative overflow-hidden rounded-[1.15rem] bg-primary px-6 py-10 text-primary-foreground sm:px-10 sm:py-12 lg:px-12 lg:py-11"
         >
           <div className="relative z-10 text-center">
-            <div className="mb-3 inline-flex items-center rounded-[4px] bg-cta px-2.5 py-1 text-xs font-medium text-cta-foreground">
+            <div className="mb-3 inline-flex items-center rounded-[4px] bg-cta px-2.5 py-1 text-[1rem] font-medium text-cta-foreground">
               Onze Aanpak
             </div>
             <h2 className="font-sans text-[32px] font-normal leading-none tracking-[-0.045em] text-primary-foreground sm:text-[46px] lg:text-[56px]">
               Hoe We Te Werk Gaan
             </h2>
-            <p className="mx-auto mt-3 max-w-[560px] text-[10px] leading-[1.35] text-primary-foreground/90 sm:text-xs">
+            <p className="mx-auto mt-3 max-w-[560px] text-base leading-[1.35] text-primary-foreground/90">
               Snel duidelijk en zonder gedoe. Zo simpel is het om te genieten van een schoon resultaat.
             </p>
           </div>
@@ -83,7 +83,7 @@ export function CTA() {
                 <h3 className="mt-4 text-base font-medium leading-tight text-primary-foreground">
                   {step.title}
                 </h3>
-                <p className="mt-1 max-w-[180px] text-[9px] leading-[1.25] text-primary-foreground/90 sm:text-[10px]">
+                <p className="mt-1 max-w-[180px] text-base leading-[1.25] text-primary-foreground/90">
                   {step.description}
                 </p>
               </motion.div>
