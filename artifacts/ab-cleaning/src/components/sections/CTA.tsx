@@ -36,7 +36,7 @@ function ProcessArrow() {
       className="pointer-events-none absolute left-[calc(50%+52px)] top-0 hidden h-[48px] w-[calc(100%-104px)] lg:block"
     >
       <path
-        d="M 8 32 C 54 1, 206 1, 252 32"
+        d="M 8 32 C 54 1, 190 1, 236 30"
         fill="none"
         stroke="white"
         strokeWidth="2"
@@ -44,7 +44,7 @@ function ProcessArrow() {
         strokeLinecap="round"
       />
       <path
-        d="M 242 25 L 252 32 L 241 38"
+        d="M 228 25 L 236 30 L 227 36"
         fill="none"
         stroke="white"
         strokeWidth="2"
