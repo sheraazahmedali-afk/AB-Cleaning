@@ -3,6 +3,7 @@ import phoneIcon from '@assets/Group_33910_1787917988995.svg';
 import discussIcon from '@assets/Group_33909_1787917988995.svg';
 import calendarIcon from '@assets/Group_33911_1787917988995.svg';
 import resultIcon from '@assets/Group_33912_1787917988996.svg';
+import processArrow from '@assets/Group_33971_1787925487974.svg';
 
 const STEPS = [
   {
@@ -29,29 +30,13 @@ const STEPS = [
 
 function ProcessArrow() {
   return (
-    <svg
-      viewBox="0 0 260 48"
-      preserveAspectRatio="none"
+    <img
+      src={processArrow}
+      alt=""
       aria-hidden="true"
-      className="pointer-events-none absolute left-[calc(50%+52px)] top-0 hidden h-[48px] w-[calc(100%-104px)] lg:block"
-    >
-      <path
-        d="M 8 32 C 54 1, 190 1, 236 30"
-        fill="none"
-        stroke="white"
-        strokeWidth="2"
-        strokeDasharray="4 4"
-        strokeLinecap="round"
-      />
-      <path
-        d="M 228 25 L 236 30 L 227 36"
-        fill="none"
-        stroke="white"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+      draggable="false"
+      className="pointer-events-none absolute -top-2 left-[calc(100%+8px)] hidden h-[48px] w-auto -translate-x-1/2 lg:block"
+    />
   );
 }
 
