@@ -57,8 +57,8 @@ export function HowItWorks() {
                   transition={{ duration: 0.45, delay: index * 0.08 }}
                   className="flex items-start gap-2.5"
                 >
-                  <div className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-[4px] bg-secondary text-primary">
-                    <Icon size={12} strokeWidth={2} />
+                  <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-[8px] bg-[#248c211a] text-primary">
+                    <Icon size={22} strokeWidth={2} />
                   </div>
                   <div>
                     <h3 className="font-sans text-base font-medium leading-tight text-foreground">
