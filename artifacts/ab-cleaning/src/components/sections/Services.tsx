@@ -102,9 +102,9 @@ export function Services() {
               <a
                 href="#contact"
                 aria-label={`Meer informatie over ${service.title}`}
-                className="flex h-4 w-4 items-center justify-center rounded-[3px] bg-primary text-primary-foreground transition-transform hover:scale-110 sm:h-5 sm:w-5"
+                className="flex h-9 w-9 items-center justify-center rounded-[6px] bg-primary text-primary-foreground transition-transform hover:scale-105"
               >
-                <ArrowUpRight size={10} strokeWidth={2.5} />
+                <ArrowUpRight size={16} strokeWidth={2} />
               </a>
             </motion.article>
           ))}
