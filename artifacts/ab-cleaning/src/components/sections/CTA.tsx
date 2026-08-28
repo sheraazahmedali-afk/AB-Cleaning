@@ -30,24 +30,24 @@ const STEPS = [
 function ProcessArrow() {
   return (
     <svg
-      viewBox="0 0 220 60"
+      viewBox="0 0 260 48"
       preserveAspectRatio="none"
       aria-hidden="true"
-      className="pointer-events-none absolute left-[calc(50%+36px)] top-0 hidden h-[60px] w-[calc(100%-72px)] lg:block"
+      className="pointer-events-none absolute left-[calc(50%+52px)] top-0 hidden h-[48px] w-[calc(100%-104px)] lg:block"
     >
       <path
-        d="M 8 43 C 50 3, 170 3, 212 43"
+        d="M 8 32 C 54 1, 206 1, 252 32"
         fill="none"
         stroke="white"
-        strokeWidth="2.5"
-        strokeDasharray="5 5"
+        strokeWidth="2"
+        strokeDasharray="4 4"
         strokeLinecap="round"
       />
       <path
-        d="M 202 35 L 212 43 L 201 48"
+        d="M 242 25 L 252 32 L 241 38"
         fill="none"
         stroke="white"
-        strokeWidth="2.5"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
