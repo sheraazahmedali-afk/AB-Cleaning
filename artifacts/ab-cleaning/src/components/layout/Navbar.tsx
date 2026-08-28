@@ -9,7 +9,7 @@ import phoneIcon from '@assets/Vector_1787924486524.svg';
 const NAV_LINKS = [
   { name: 'Diensten', href: '#diensten' },
   { name: 'Over Ons', href: '/over-ons' },
-  { name: 'Reviews', href: '#reviews' },
+  { name: 'Reviews', href: '/reviews' },
   { name: 'FAQ', href: '#faq' },
   { name: 'Contact', href: '#quote' },
 ];

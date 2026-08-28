@@ -4,9 +4,9 @@ import ctaShape from '@assets/Rectangle_9_1787922227153.png';
 
 const quickLinks = [
   ['Home', '#home'],
-  ['Diensten', '#services'],
+  ['Diensten', '#diensten'],
   ['Over ons', '/over-ons'],
-  ['Reviews', '#reviews'],
+  ['Reviews', '/reviews'],
   ['Contact', '#quote'],
 ];
 
