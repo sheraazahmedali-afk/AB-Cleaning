@@ -83,7 +83,7 @@ export function Features() {
             </p>
           </div>
 
-          <div className="mt-5 w-full max-w-[620px] rounded-[14px] bg-[#e7f2df] px-5 py-4">
+          <div className="mt-5 w-full max-w-[430px] rounded-[14px] bg-[#e7f2df] px-5 py-4">
             <ul className="space-y-2.5">
               {CHECKLIST.map((item) => (
                 <li key={item} className="flex items-center gap-3 text-base leading-tight text-foreground/80">
